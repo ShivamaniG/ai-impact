@@ -1,0 +1,6 @@
+Person_ID,Persona_Type,Gender,Age,Literacy_Level,Occupation_Type,Income_Class,Household_Size,Children_Count,Social_Category,POVERTY_PROXY,WORK_PARTICIPATION
+Person1,Rich Male Business Owner,Male,46,Graduate,Business,High,4,2,General,0.10,1
+Person2,Middle Class Female IT Employee,Female,29,Post-Graduate,Service,Middle,3,0,General,0.25,1
+Person3,Poor Female Street Vendor,Female,38,Primary,Vendor,Low,5,3,SC,0.78,1
+Person4,Daily Wage Construction Worker,Male,41,Illiterate,Labor,Low,6,2,ST,0.85,1
+Person5,Senior Citizen Slum Resident,Female,70,Illiterate,Retired,Low,3,0,ST,0.90,0

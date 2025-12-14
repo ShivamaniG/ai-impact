@@ -1,0 +1,6 @@
+Person_ID,Persona_Type,Gender,Age,Literacy_Level,Occupation_Type,Income_Class,Household_Size,Children_Count,Social_Category,POVERTY_PROXY,WORK_PARTICIPATION
+P001,Urban_Worker,Male,35,High,Formal,Middle,4,2,General,0.3,Full-time
+P002,Rural_Farmer,Female,45,Low,Agriculture,Low,6,3,OBC,0.7,Self-employed
+P003,Student,Female,22,High,Student,Low,3,0,General,0.4,Part-time
+P004,Senior_Citizen,Male,68,Medium,Retired,Low,2,0,SC,0.6,None
+P005,Small_Business,Male,40,Medium,Business,Middle,5,2,General,0.35,Self-employed
